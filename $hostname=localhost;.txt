@@ -1,0 +1,4 @@
+$hostname="localhost";
+$username="techcham_OJTAdmin";
+$password="1eg[UXTs(m[V";
+$dbname="techcham_OJTSystem";
