@@ -1,0 +1,11 @@
+# Windows and editors
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+# Secrets: never commit (commit a .env.example with empty values instead)
+.env
+.env.*
+!.env.example
+*.log
